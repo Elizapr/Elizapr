@@ -33,6 +33,7 @@
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat&logo=express&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)   
 
 ### Data Science & Visualization  
 `Pandas`, `NumPy`, `Matplotlib`, `Plotly`, `Dash`, `Scikit-learn`, `Bokeh`, `IBM Cognos`
